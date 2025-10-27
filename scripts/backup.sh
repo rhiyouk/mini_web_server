@@ -21,7 +21,7 @@ tar -czf "$BACKUP_FILE" -C "$HTML_DIR" .
 
 #Vérifier si la sauvegarde a réussi
 if [ $? -eq 0 ]; then
-    echo "Sauvegarde réussie : $BACKUP_FILE"
+    echo "[$DATE] Sauvegarde réussie : $BACKUP_FILE"
 else
-    echo "Échec de la sauvegarde"
+    echo "[$DATE] Échec de la sauvegarde"
 fi          

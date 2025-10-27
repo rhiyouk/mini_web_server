@@ -2,3 +2,9 @@
 #COMMANDE POUR FAIRE UNE SAUVEGARDE CHAQUE JOUR 
 
 0 1 * * * ~/mini_web_server/backup.sh >> ~/mini_web_server/logs/backup.log 2>&1
+
+# Vérifie la taille des logs toutes les 2 heures
+0 */2 * * * /home/riuk/riuk-server/scripts/monitor.sh
+
+# Nettoie les vieilles sauvegardes chaque jour à 2h du matin
+0 2 * * * /home/riuk/riuk-server/scripts/clean_old_backups.sh

@@ -1,0 +1,3 @@
+backup/html_*
+backup/sql_*
+logs/backup.*

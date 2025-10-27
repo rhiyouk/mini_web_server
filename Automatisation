@@ -1,0 +1,4 @@
+#CRON AUTOMATISATION
+#COMMANDE POUR FAIRE UNE SAUVEGARDE CHAQUE JOUR 
+
+0 1 * * * ~/mini_web_server/backup.sh >> ~/mini_web_server/logs/backup.log 2>&1
